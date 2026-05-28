@@ -1,0 +1,75 @@
+{
+	"info": {
+		"_postman_id": "c61b0c03-5188-466d-8b01-30048cbdb89f",
+		"name": "GitHub Profile Analyzer API",
+		"description": "Collection for testing the GitHub Profile Analyzer API.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Analyze Profile",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/profiles/octocat",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"profiles",
+						"octocat"
+					]
+				},
+				"description": "Fetches a GitHub profile, analyzes it, and saves the data to the MySQL database."
+			},
+			"response": []
+		},
+		{
+			"name": "2. Get All Profiles",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/profiles",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"profiles"
+					]
+				},
+				"description": "Retrieves all analyzed profiles from the database."
+			},
+			"response": []
+		},
+		{
+			"name": "3. Get Single Profile",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/profiles/octocat",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"profiles",
+						"octocat"
+					]
+				},
+				"description": "Retrieves a specific analyzed profile from the database."
+			},
+			"response": []
+		}
+	]
+}
